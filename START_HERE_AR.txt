@@ -1,0 +1,71 @@
+CS311 - PHASE 2 | ABDULLAH HUSSIEN | 24030107
+================================================
+
+IMPORTANT:
+- This project is a SIMPLE Python grid implementation of Dijkstra and A*.
+- It is NOT the full ROS/TurtleBot 3 experiment from the paper.
+- Read and understand the code before you submit it.
+
+1) DOWNLOAD AND UNZIP
+   Download the project ZIP and choose Extract All.
+   Open the CS311_Abdullah_Phase2 folder.
+
+2) INSTALL PYTHON
+   Open https://www.python.org/downloads/
+   Install Python 3 on Windows. During install, enable "Add Python to PATH" if shown.
+
+3) OPEN TERMINAL
+   Open the folder, click in the address bar, type cmd, and press Enter.
+   Or right-click inside the folder and choose Open in Terminal.
+
+4) RUN
+   Enter:
+      py main.py
+   If this does not work, try:
+      python main.py
+   Read the path and cost printed for Dijkstra and A*.
+
+5) TEST
+   Enter:
+      py -m unittest -v
+   Or:
+      python -m unittest -v
+   Look for "Ran 6 tests" and "OK".
+
+6) OPEN GITHUB
+   Sign in at https://github.com/
+   Click + at the upper right, then New repository.
+   Repository name: CS311-Path-Planning-Abdullah
+   Choose Public (unless your instructor asks for Private).
+   Click Create repository.
+
+7) UPLOAD FILES
+   On the empty repository page choose "uploading an existing file".
+   Drag into the page all files and the results folder from inside
+   CS311_Abdullah_Phase2. Do not upload only the ZIP.
+   Type a commit message such as "Add Python path planning project".
+   Click Commit changes.
+
+8) GITHUB RELEASE
+   On repository page, go to Releases > Create a new release.
+   Click Choose a tag, enter v1.0, and create the new tag.
+   Release title: v1.0 - CS311 Final Project
+   Click Publish release.
+
+9) SUBMIT
+   Copy the GitHub repository URL.
+   Submit the URL or repository as required by the instructor's Phase 2 form.
+   If Phase 2 form asks for ZIP instead, upload the ZIP as specified.
+   The Phase 1 presentation does NOT replace the Phase 2 repository.
+
+10) DISCUSSION (13 DECEMBER 2026 PER THE ASSIGNMENT)
+   - Dijkstra: checks the lowest known path cost.
+   - A*: checks the path cost plus a guess to the goal.
+   - S: start; G: goal; #: wall; *: path; .: open cell.
+   - neighbors(): gets free nearby cells.
+   - make_path(): puts the final route in order.
+   - test_algorithms.py: checks correct answers.
+   - Our maps are simplified; we do not use ROS or real robot motion.
+
+CAUTION: Original paper PDF was unavailable when this educational project was prepared.
+The project must not be presented as a full reproduction of the published experiment.

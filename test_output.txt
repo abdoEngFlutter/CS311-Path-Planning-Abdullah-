@@ -1,0 +1,11 @@
+test_bad_map (test_algorithms.PathTests.test_bad_map) ... ok
+test_clear_map (test_algorithms.PathTests.test_clear_map) ... ok
+test_no_path (test_algorithms.PathTests.test_no_path) ... ok
+test_same_start_and_goal (test_algorithms.PathTests.test_same_start_and_goal) ... ok
+test_start_is_wall (test_algorithms.PathTests.test_start_is_wall) ... ok
+test_walls (test_algorithms.PathTests.test_walls) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
