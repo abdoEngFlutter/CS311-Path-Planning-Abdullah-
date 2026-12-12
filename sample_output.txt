@@ -1,0 +1,62 @@
+
+=== Open map ===
+
+A*
+Path cost: 5.657
+Expanded cells: 4
+Path: [(0, 0), (1, 1), (2, 2), (3, 3), (4, 4)]
+S . . . .
+. * . . .
+. . * . .
+. . . * .
+. . . . G
+
+Relaxed A*
+Path cost: 5.657
+Expanded cells: 4
+Path: [(0, 0), (1, 1), (2, 2), (3, 3), (4, 4)]
+S . . . .
+. * . . .
+. . * . .
+. . . * .
+. . . . G
+
+=== Map with obstacles ===
+
+A*
+Path cost: 9.414
+Expanded cells: 13
+Path: [(0, 0), (1, 0), (2, 0), (2, 1), (2, 2), (3, 2), (3, 3), (3, 4), (4, 5), (5, 5)]
+S . . . . .
+* # # # . .
+* * * # . .
+# # * * * .
+. . . # . *
+. . . . . G
+
+Relaxed A*
+Path cost: 9.414
+Expanded cells: 13
+Path: [(0, 0), (1, 0), (2, 0), (2, 1), (2, 2), (3, 2), (3, 3), (3, 4), (4, 5), (5, 5)]
+S . . . . .
+* # # # . .
+* * * # . .
+# # * * * .
+. . . # . *
+. . . . . G
+
+=== No path ===
+
+A*
+Path: No path
+Expanded cells: 1
+S # .
+# # .
+. . G
+
+Relaxed A*
+Path: No path
+Expanded cells: 1
+S # .
+# # .
+. . G

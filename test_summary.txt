@@ -1,0 +1,4 @@
+Automated test summary
+Command: python -m unittest -v
+Result: 6 tests passed, 0 failed.
+Note: these are results from this Python implementation, not the research paper's experiments.

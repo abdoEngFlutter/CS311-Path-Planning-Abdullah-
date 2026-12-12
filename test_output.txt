@@ -1,0 +1,11 @@
+test_invalid_non_rectangular_grid ... ok
+test_invalid_start_on_obstacle ... ok
+test_no_path ... ok
+test_obstacle_map_finds_valid_path ... ok
+test_open_map_finds_path ... ok
+test_start_equals_goal ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK

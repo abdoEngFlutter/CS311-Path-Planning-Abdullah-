@@ -1,0 +1,12 @@
+قائمة تسليم Phase 2
+
+[ ] رفع ملفات المشروع كاملة إلى GitHub (وليس ZIP فقط).
+[ ] التأكد من وجود main.py وalgorithms.py وtest_algorithms.py.
+[ ] التأكد من وجود README.md وPAPER_REFERENCE.txt.
+[ ] التأكد من وجود مجلد results وفيه sample_output.txt وtest_output.txt.
+[ ] تشغيل py main.py.
+[ ] تشغيل py -m unittest -v والتأكد من ظهور OK.
+[ ] عمل commits واضحة.
+[ ] إنشاء Tag/Release باسم v1.0 بعد آخر تعديل.
+[ ] وضع رابط GitHub في نموذج التسليم أو LMS حسب تعليمات الدكتور.
+[ ] الاستعداد لشرح الكود والاختبارات والاختلافات عن البحث.
